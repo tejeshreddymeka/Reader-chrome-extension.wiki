@@ -21,4 +21,5 @@
 5. Now enjoy the great reader experience with this extension  :-)
 
 
-
+## Note:-
+   Reload the page inorder to apply the changes..!
