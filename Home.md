@@ -14,7 +14,7 @@
 
 ## Installation
 
-1. Download this repository.
+1. Download this repository and extract the file.
 2. Open Google chrome and goto " chrome://extensions/ " (without quotes).
 3. Switch on the developer mode by click on the top right toggle switch.
 4. Now click on " Load Unpacked " and select the folder that you have downloaded.
