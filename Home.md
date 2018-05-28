@@ -30,6 +30,7 @@
 
 * That's it , You have your notes without any tedious tasks like selecting the sentence, copying , opening text editor , pasting there...   zzZZ...!
 * Now with this extension , You need not worry about all these tedious tasks and enjoy the best reader experience.
+* We have even added "Load Selected File" option which would allow you to load the notes that you previously written and can append more sentences to you notes by using "Add Selected Text" option.
 * Please don't forget to donate your cpu time [not any currency] by just click on "donate your time" icon that you see when you click the "Reader " chrome extension.  Thank you...!
 
 ## Installation
