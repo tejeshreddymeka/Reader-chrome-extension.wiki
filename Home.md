@@ -1,16 +1,36 @@
 #  Reader-chrome-extension
 
-* This Extension will help you to get more reading experience with the following features
+* This Extension will help you to get best reading experience while browsing the webpages with the following features
 
 ## Features
 
-* Switch On the "Select Search" option by clicking on the "Reader" extension icon. This will allow to get the meaning or definition of the select word without any page reloads.
+* Switch On the "Select Search" option by clicking on the "Reader" extension icon. This will allow to get the meaning or definition of the select word by just highlighting and without any page reloads or any right clicking and searching in google and without any opening new tabs.
 
-![screenshot1](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/Screenshot%20(1789).png)
+![selectSearch Image](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/SelectSearch.png)
 
 * Switch On the "dark background" option which would change the background to dark so that your eyes won't experience any strain because of staring at computers for long hours or night hours. 
 
-![screenshot2](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/Screenshot%20(1790).png)
+![dark background image ](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/DarkBackground.png)
+
+* Switch On the "add to Notes" feature to add what ever the selected sentence you want in your notes.
+
+![notespic1](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic1.png)
+
+* By just highlighting the required sentence and clicking on the "Add Selected Text" button you see in the right bottom corner tab you can add that sentence to your notes.
+
+![notespic2](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic2.png)
+
+![notepic3](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notesPic3.png)
+
+![notespic4](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic4.png)
+
+* After adding all the sentences that you want to appear in yout note , just click on the "Save Text To File " button after entering the filename to save the file.
+
+![notespic5](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic5.png)
+
+* That's it , You have your notes without any tedious tasks like selecting the sentence, copying , opening text editor , pasting there...   zzZZ...!
+* Now with this extension , You need not worry about all these tedious tasks and enjoy the best reader experience.
+* Please don't forget to donate your cpu time [not any currency] by just click on "donate your time" icon that you see when you click the "Reader " chrome extension.  Thank you...!
 
 ## Installation
 
