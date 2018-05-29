@@ -16,7 +16,7 @@
 
 ![notespic1](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic1.png)
 
-* By just highlighting the required sentence and clicking on the "Add Selected Text" button you see in the right bottom corner tab you can add that sentence to your notes.
+* By just highlighting the required sentence and clicking on the "Add Selected Text" button you see in the right bottom corner tab you can add that sentence to your notes. You can even write your own words by clicking on the "text area" below "Text to Save:".
 
 ![notespic2](https://raw.githubusercontent.com/tejeshreddymeka/Reader-chrome-extension/master/notespic2.png)
 
