@@ -43,4 +43,5 @@
 
 
 ## Note:-
-   Reload the page inorder to apply the changes..!
+   * Reload the page inorder to apply the changes..!
+   * Select search feature will only work if your device is connect to internet. If you lost internet connection the last searched word will we displayed.
